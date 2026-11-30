@@ -51,6 +51,10 @@ Terminal front ends for the tools above.
 - **[super-video-piano](https://github.com/zealtv/super-video-piano)** — An experimental video instrument.
 - **[Adelaide to Melbourne](https://github.com/zealtv/adelaidetomelbourne)** — Max patches and source video for a video-to-MIDI sonification work. [Watch](https://vimeo.com/zealtv/adelaidetomelbourne).
 
+## Small tools
+
+- **[iso-square-dot-graph](https://github.com/zealtv/iso-square-dot-graph)** — Printable dot-journal paper: a square dot grid with a light isometric grid on top, for sketching in 3D. [Make your own](https://zealtv.github.io/iso-square-dot-graph/).
+
 ---
 
 [Website](https://zeal.co) 
