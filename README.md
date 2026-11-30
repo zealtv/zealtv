@@ -53,4 +53,4 @@ Terminal front ends for the tools above.
 
 ## Small tools
 
-- **[iso-square-dot-graph](https://github.com/zealtv/iso-square-dot-graph)** — Printable dot-journal paper: a square dot grid with a light isometric grid on top, for sketching in 3D. [Make your own](https://zealtv.github.io/iso-square-dot-graph/).
+- **[iso-square-dot-graph](https://github.com/zealtv/iso-square-dot-graph)** — Printable dot-journal: square dot grid with a light isometric grid on top
